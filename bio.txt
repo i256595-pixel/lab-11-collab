@@ -1,0 +1,2 @@
+We are ABC Group.
+This lab taught us Git branching, merging, conflicts, and GitHub Pages.
